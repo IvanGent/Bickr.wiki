@@ -1,1 +1,4 @@
-Welcome to the First_Solo_Project wiki!
+Welcome to the "INSERT TITLE HERE(still thinking)" wiki!
+
+This is my clone of Flickr
+
