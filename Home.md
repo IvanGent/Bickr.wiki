@@ -1,4 +1,4 @@
-Welcome to the "INSERT TITLE HERE(still thinking)" wiki!
+Welcome to the Bickr wiki!
 
 This is my clone of Flickr
 
