@@ -1,4 +1,4 @@
-![Database Schema image](https://github.com/IvanGent/Bickr/blob/master/backend/images/DatabaseSchema.pdf)
+![Database_Schema_image](https://github.com/IvanGent/Bickr/blob/master/backend/images/DatabaseSchema.pdf)
 
 ## `Users`
 
