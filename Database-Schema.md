@@ -1,3 +1,5 @@
+![Database Schema image](https://github.com/IvanGent/Bickr/blob/master/backend/images/DatabaseSchema.pdf)
+
 ## `Users`
 
 | column name     | data type | constraints               |
